@@ -25,7 +25,11 @@ Temp mail in AdGuard Mail offers two modes:
 
 - **Guest mode:** Your temporary email address stays active for up to 7 days after your last interaction with AdGuard Mail, but a guest mailbox can exist for no longer than 6 months in total.
 
-> Keep in mind that your guest mailbox is tied to your browser. In the web version, you can access it as long as your browser data is preserved. If you clear your cookies or switch to another browser, you may lose access to the mailbox. Once your address expires, you can simply create a new one.
+:::note
+
+In guest mode, the mailbox is tied to your browser. In the web version, you can access it as long as your browser data is preserved. If you clear your cookies or switch to another browser, you may lose access to the mailbox. Once your address expires, you can simply create a new one.
+
+:::
 
 - **Signed-in mode:** Your temporary email address has no time limit. You can keep it for as long as you like.
 
