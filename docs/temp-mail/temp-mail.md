@@ -13,7 +13,7 @@ To get a temporary email address, open AdGuard Mail and either sign in to your a
 
 ![Choosing guest mode on the login page](https://cdn.adtidy.org/content/release_notes/mail/ag-mail-v-1-7/v1-7/login_guest_en.png)
 
-To get a different address, click *Get new address* and choose your preferred username and domain. Keep in mind that **this will permanently delete your current address and its inbox, and neither can be recovered**.
+To get a different address, click *Get new address* and choose a username — and a domain, if your plan allows. Keep in mind that **this will permanently delete your current address and its inbox, and neither can be recovered**.
 
 ![Guest mode](https://cdn.adtidy.org/content/release_notes/mail/ag-mail-v-1-7/v1-7/guest_temp_en.png)
 
