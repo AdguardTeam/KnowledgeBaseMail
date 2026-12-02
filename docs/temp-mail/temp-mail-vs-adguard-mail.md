@@ -13,7 +13,7 @@ Both services are suitable for one-time tasks like activating a free trial or ge
 
 | **Feature** | **AdGuard Temp Mail** | **Temp mail in AdGuard Mail** |
 | --- | --- | --- |
-| **Lifetime** | up to 7 days | **Guest mode:** active for up to 7 days after your last interaction, with a maximum lifetime of 6 months **Signed-in mode:** No time limit |
+| **Lifetime** | up to 7 days | **Guest mode:** active for up to 7 days after your last interaction, with a maximum lifetime of 6 months. **Signed-in mode:** No time limit |
 | **Availability** | Only on the webpage where you open it | Web version, mobile and desktop |
 | **Registration** | Not required | **Guest mode:** create and manage your temporary address, receive and read emails, and customize basic app settings without registration  **Signed-in mode:** register to save your mailbox data, sync it across devices, and unlock additional settings |
 
